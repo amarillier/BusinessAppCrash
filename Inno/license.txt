@@ -1,0 +1,1 @@
+This application is created by Tanium for Performance and stress testing purposes only

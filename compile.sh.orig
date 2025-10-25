@@ -1,0 +1,30 @@
+#!/bin/sh
+
+echo "Compiling BusinessApp for MacOS platforms..."
+
+# Create bin directory
+mkdir -p bin
+
+echo "MacOS compilation complete!"
+echo "Files created in bin/ directory:"
+echo "- macOS: BusinessApp-mac, BusinessApp-mac-arm64, BusinessAppDll.dylib, BusinessAppDll-arm64.dylib"
+echo ""
+
+# C compilation (real crashes)
+echo ""
+echo "=== Building C executables (real crashes) ==="
+# Build C wrapper for shared library version checking
+echo "Building shared library version checker..."
+gcc -o bin/lib_version lib_version.c -ldl
+
+# Build C crash executables and shared libraries
+echo "Building C crash executables and shared libraries..."
+if [ -f "compile-mac.sh" ]; then
+    chmod +x compile-mac.sh
+    ./compile-mac.sh
+fi
+if [ $? -eq 0 ]; then
+    echo "✓ lib_version built successfully"
+else
+    echo "⚠️ Failed to build lib_version (requires gcc and libdl)"
+fi

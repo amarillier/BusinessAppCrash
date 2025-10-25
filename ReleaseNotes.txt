@@ -1,0 +1,11 @@
+Release notes
+
+0.1.NEXT
+- nothing specific planned for now
+
+Known issues:
+- compile / make scripts to compile to alternate names would be nice, not currently there so we can use configure_app.sh, compile, then rename for now
+
+0.1.0 
+- initial checkin
+- Windows, Linux and MacOS app crashes
