@@ -56,3 +56,5 @@ void VersionInfo() {
     printf("Platform: %s/%s\n", sys_info.sysname, sys_info.machine);
     printf("Purpose: %s\n", DLL_PURPOSE);
 }
+
+// "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

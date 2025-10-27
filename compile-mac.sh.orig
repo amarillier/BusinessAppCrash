@@ -66,3 +66,5 @@ echo "  ./bin/${APP_NAME}-mac dll_normal"
 echo "  ./bin/${APP_NAME}-mac dll_crash"
 echo "  ./bin/${APP_NAME}-mac version"
 echo "  ./bin/${APP_NAME}-mac dll_version"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

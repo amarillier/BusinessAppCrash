@@ -41,3 +41,5 @@ rsync -av ${UBUNTU_USER}@${UBUNTU_HOST}:${UBUNTU_PATH}/*.h . 2>/dev/null || echo
 echo ""
 echo "[SUCCESS] Sync complete! Binaries at:"
 ls -la ./bin/JitterBug-linux* ./bin/JitterCore.so* ./bin/lib_version 2>/dev/null || echo "No binaries found"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

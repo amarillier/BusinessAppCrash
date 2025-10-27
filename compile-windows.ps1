@@ -147,3 +147,5 @@ Write-Host "  .\bin\JitterBug.exe dll divide_by_zero"
 Write-Host "  .\bin\JitterBug.exe dll true_crash"
 Write-Host "  .\bin\JitterBug.exe dll normal"
 Write-Host "`nRun: .\test_win.ps1 to test all crash types"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

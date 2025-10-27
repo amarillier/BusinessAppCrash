@@ -179,3 +179,5 @@ quick-test:
 	@./bin/MechanicalBeans.exe access_violation || echo "Windows test failed"
 	@echo "Linux:"
 	@./bin/MechanicalBeans-linux access_violation || echo "Linux test failed"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

@@ -99,3 +99,5 @@ echo "- macOS Console.app"
 echo "- System logs"
 echo "- Crash report files"
 echo "- Third-party monitoring tools"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

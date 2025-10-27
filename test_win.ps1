@@ -158,3 +158,5 @@ Write-Host "2. Go to Windows Logs > Application"
 Write-Host "3. Look for recent events with Event ID 1000"
 Write-Host "4. Search for 'crash_test' or 'crash' in the messages"
 Write-Host "5. These C crashes should definitely appear in Event Logs!"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

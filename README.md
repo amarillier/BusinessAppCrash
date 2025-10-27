@@ -399,3 +399,5 @@ If the `-runtime` parameter isn't working:
 ## License
 
 This project is provided as-is for crash testing and monitoring system validation purposes.
+
+## "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

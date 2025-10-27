@@ -90,3 +90,5 @@ Write-Host "2. Navigate to: Windows Logs > Application"
 Write-Host "3. Click 'Filter Current Log...'"
 Write-Host "4. Set Event IDs: 1000, 1001, 1002"
 Write-Host "5. Click OK and look for BusinessApp entries"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

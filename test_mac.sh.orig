@@ -57,3 +57,5 @@ echo "1. Open Console.app and look for crash reports"
 echo "2. Check ~/Library/Logs/DiagnosticReports/ for .crash files"
 echo "3. Run: log show --predicate 'process == \"BusinessApp\"' --last 1h"
 echo "4. Run: ls -la ~/Library/Logs/DiagnosticReports/ | grep BusinessApp"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

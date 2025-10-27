@@ -240,3 +240,4 @@ echo "1. Test C crashes: .\\test_win.ps1"
 echo "2. Test Go crashes: .\\test_win.ps1"
 echo "3. Check Event Logs: .\\check_crashes.ps1"
 
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942

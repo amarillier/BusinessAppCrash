@@ -58,3 +58,5 @@ echo "2. Check for core dumps: ls -la core*"
 echo "3. Check dmesg: dmesg | tail -20"
 echo "4. Check syslog: tail -f /var/log/syslog | grep BusinessApp"
 echo "5. Check if core dumps are enabled: ulimit -c"
+
+# "Now this is not the end. It is not even the beginning of the end. But it is, perhaps, the end of the beginning." Winston Churchill, November 10, 1942
